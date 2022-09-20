@@ -5,7 +5,7 @@ __for lazys, heres a image.__
 ![image](https://user-images.githubusercontent.com/89841173/191187329-c8e37d52-fb4d-4785-9295-e407a8dd24f6.png)
 As you can see, thats kinda low.
 
-This is because this applications runs in administrator, in a command prompt, and runs a powershell script to **enable** powershell scripts to run on your computer.
+This is because this application runs in administrator, in a command prompt, and runs a powershell script to **enable** powershell scripts to run on your computer.
 This can be unsecure if running a different program that is _malicious_, and can take advantage of the enabled powershell and attack your computer.
 **the script runs this following powershell command:**
 `set-executionpolicy unrestricted`
