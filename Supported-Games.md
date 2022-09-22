@@ -1,5 +1,5 @@
 ## Supported Games
-
+### This only applies to anonymous accounts.
 Currently there are over 460+ games supported.
 
 **This list is from [SteamDB](https://steamdb.info/), Check to see if your game works on NetherWorkshopDownloader even if it is not on the list.**
