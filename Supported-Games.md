@@ -2,7 +2,7 @@
 
 Currently there are over 460+ games supported.
 
-**This comes from SteamDB, Check to see if your game works on NetherWorkshopDownloader even if it is not on the list.**
+**This list is from [SteamDB](https://steamdb.info/), Check to see if your game works on NetherWorkshopDownloader even if it is not on the list.**
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
