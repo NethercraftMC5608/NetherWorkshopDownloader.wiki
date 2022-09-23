@@ -12,3 +12,7 @@ Able to login with your own steam accounts to download mods not currently for th
 23rd September 2022 | Progress is now 45% higher. Almost there :) 🥇 
 
 22nd September 2022 | Progress is now 10% higher. We are getting there. 👍 
+
+21nd September 2022 | Progress is now 20% higher. 👍 
+
+20nd September 2022 | Progress is 0%. We are just getting started. 😃 
