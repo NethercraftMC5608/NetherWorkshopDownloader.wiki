@@ -2,10 +2,11 @@
 
 A gui based, SteamCMD collection and mod downloader.
 
-## Progress 45% ETA: 25th September 2022
+## Progress 90% ETA: 25th September 2022
 Able to login with your own steam accounts to download mods not currently for the anonymous accounts.
 
 
 ## Development Updates
-
+23rd September 2022 | Progress is now 45% higher. Almost there :) 🥇 
+***
 22nd September 2022 | Progress is now 10% higher. We are getting there. 👍 
