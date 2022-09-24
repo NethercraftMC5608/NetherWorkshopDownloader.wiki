@@ -13,5 +13,3 @@ As you can see, 4 out of 61 vendors flag NetherWorkshopDownloader2 as a virus. A
 This is because this application executes a command to **allow** powershell scripts to run on your computer while running as an administrator and in a command prompt. Running a new application that is _malicious_ and able to exploit the enabled powershell can attack your computer.
 **The script runs this following powershell command:**
 `set-executionpolicy unrestricted`
-
-**I have lost the source code for this project so i am unable to provide a open release but a compiled close release. Sorry! but most important stuff is still in the file.**
