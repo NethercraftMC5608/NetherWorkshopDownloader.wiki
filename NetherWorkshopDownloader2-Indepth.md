@@ -4,7 +4,7 @@ Made in python.
 
 **I dont really wan't to share all the source code in one bit, but in snippets. I just wan't people to know how it works and trust it and what not.**
 
-[Source Code](https://pastebin.com/jDT9Mn3m)
+[V1.0C Source Code](https://pastebin.com/jDT9Mn3m)
 Password is at the bottom of this page.
 
 *Any unobfuscated code can be used, but credit must be given.*
