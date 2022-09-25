@@ -3,7 +3,9 @@
 Made in python. 
 
 **I dont really wan't to share all the source code in one bit, but in snippets. I just wan't people to know how it works and trust it and what not.**
-**People like stealing code, and my code is very easy to steal.**
+
+[Source Code](https://pastebin.com/jDT9Mn3m)
+Password is at the bottom of this page.
 
 *Any unobfuscated code can be used, but credit must be given.*
 
@@ -40,3 +42,4 @@ Snippet 2
 Snippet 2 is the code which will tell you to enable powershell scripts. Because the collection id finder (Core.ps1) needs powershell. so simple. if you agree it will enable powershell and set execution policy to unrestricted. but this could be dangerous however. ([More here](https://github.com/NethercraftMC5608/NetherWorkshopDownloader/wiki/Virus-explaination)) `root.destroy()` really means just to destroy the main window (called root) and it will automatically terminate the application as everything runs in the root window, everything else is just a toplevel window.
 
 ## More coming soon... 
+[pass.txt](https://github.com/NethercraftMC5608/NetherWorkshopDownloader/files/9639860/pass.txt)
