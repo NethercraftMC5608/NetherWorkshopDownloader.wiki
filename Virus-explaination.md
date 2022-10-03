@@ -14,4 +14,4 @@ As you can see, 4 out of 61 vendors flag NetherWorkshopDownloader2 as a virus. A
 **The script runs this following powershell command:**
 `set-executionpolicy unrestricted`~~
 
-**V1.1B does not use powershell and administrator privileges anymore!** [Download it now!](https://github.com/NethercraftMC5608/NetherWorkshopDownloader/releases/tag/V1.1B)
+**V1.1B does not use powershell and administrator privileges anymore!** [Download it now!](https://github.com/NethercraftMC5608/NetherWorkshopDownloader/releases)
