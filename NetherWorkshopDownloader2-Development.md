@@ -7,7 +7,7 @@ Able to login with your own steam accounts to download mods not currently for th
 
 
 ## Development Updates
-24th September 2022 | Progress is now 0.1% higher. 100% Yay! 🍰  [Get it now!](https://github.com/NethercraftMC5608/NetherWorkshopDownloader/releases/tag/NetherWorkshopDownloader2)
+24th September 2022 | Progress is now 0.1% higher. 100% Yay! 🍰  [Get it now!](https://github.com/NethercraftMC5608/NetherWorkshopDownloader/releases/tag/V2.0-Experimental)
 ***
 24th September 2022 | Progress is now 0.9% higher. Just compiling! 🥳 
 
