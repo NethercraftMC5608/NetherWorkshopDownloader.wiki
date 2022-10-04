@@ -13,7 +13,7 @@ https://discord.gg/hakxEpem48
 
 ![frame](https://user-images.githubusercontent.com/89841173/193704573-0570dcc0-c2ec-42e7-a536-da739b082ed7.png)
 
-**Ethereum (Or Any Ethereum Tokens! (e.g USDT, USDC, BNB)
+**Ethereum (Or Any Ethereum Tokens! (e.g USDT, USDC, BNB)**
 
 **0x40BbA3f72CeFf90490De18cb155871339284998c**
 
