@@ -6,8 +6,9 @@ _Uncached workshop mods take longer to download, whereas cached mods download in
 * XCOM 2
 * Goat Simulator
 * Wallpaper Engine
-* Star wars Empire at war
+* Starwars Empire at war
 * Kerbal space program
+* Darkest Dungeon
 
 ## Coming Soon
 
