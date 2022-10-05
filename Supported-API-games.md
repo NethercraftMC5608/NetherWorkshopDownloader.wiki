@@ -9,6 +9,7 @@ _Uncached workshop mods take longer to download, whereas cached mods download in
 * Starwars Empire at war
 * Kerbal space program
 * Darkest Dungeon
+* People Playground
 
 ## Coming Soon
 
