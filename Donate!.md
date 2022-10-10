@@ -5,6 +5,8 @@ https://discord.gg/hakxEpem48
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/O5O7797TV)
 
+_I don't run any advertisements on my downloader, and I only have a donation page where people can donate $1, but after all the legalities and taxes, it only comes out to 0.6 USD. Which is one dollar in my currency!_
+
 ### Crypto!
 
 **Bitcoin:**
