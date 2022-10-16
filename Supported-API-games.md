@@ -10,7 +10,7 @@ _Uncached workshop mods take longer to download, whereas cached mods download in
 * Kerbal space program
 * Darkest Dungeon
 * People Playground
-
+* Hearts of Iron IV
 ## Coming Soon
 
 * The Binding Of Issac Rebirth
