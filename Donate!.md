@@ -3,8 +3,6 @@ Anyone who donates will get a personal thank you and a role in my discord server
 https://discord.gg/hakxEpem48
 (if you are doing a crypto donation, provide your discord username in the note of transaction! I will send you a thank you and give you a role!)
 
-### **Every time you [donate](https://github.com/NethercraftMC5608/NetherWorkshopDownloader/wiki/Donate!). I would send half of your donation (excluding fees) to a random charity!**
-
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/O5O7797TV)
 
 _I don't run any advertisements on my downloader, and I only have a donation page where people can donate $1, but after all the legalities and taxes, it only comes out to 0.6 USD. Which is one dollar in my currency!_
