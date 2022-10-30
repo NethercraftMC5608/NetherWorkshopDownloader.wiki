@@ -11,9 +11,10 @@ _Uncached workshop mods take longer to download, whereas cached mods download in
 * Darkest Dungeon
 * People Playground
 * Hearts of Iron IV
+* The Binding of Isaac: Rebirth
+
 ## Coming Soon
 
-* The Binding Of Issac Rebirth
 * Crusader Kings III
 * Terraria
 
