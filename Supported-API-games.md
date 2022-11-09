@@ -12,6 +12,7 @@ _Uncached workshop mods take longer to download, whereas cached mods download in
 * People Playground
 * Hearts of Iron IV
 * The Binding of Isaac: Rebirth
+* Scrap Mechanic
 
 ## Coming Soon
 
