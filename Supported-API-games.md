@@ -13,6 +13,7 @@ _Uncached workshop mods take longer to download, whereas cached mods download in
 * Hearts of Iron IV
 * The Binding of Isaac: Rebirth
 * Scrap Mechanic
+* Hotline Miami 2: Wrong Number
 
 ## Coming Soon
 
