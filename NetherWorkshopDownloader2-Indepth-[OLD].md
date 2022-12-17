@@ -1,5 +1,5 @@
 ## NetherWorkshopDownloader2 Source Code Snippets
-**You wanna see the insides of NetherWorkshopDownloader?**
+**You wanna see the insides of NetherWorkshopDownloader? [OLD]**
 Made in python. 
 
 **I dont really wan't to share all the source code in one bit, but in snippets. I just wan't people to know how it works and trust it and what not.**
