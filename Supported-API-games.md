@@ -15,7 +15,8 @@ _Uncached workshop mods take longer to download, whereas cached mods download in
 * Scrap Mechanic
 * Hotline Miami 2: Wrong Number
 * Terraria
-
+* Stormworks: Build and Rescue
+* Sid Meier’s Civilization VI
 ## Coming Soon
 
 * Crusader Kings III
