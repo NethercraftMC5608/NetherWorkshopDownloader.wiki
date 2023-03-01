@@ -18,6 +18,8 @@ _Uncached workshop mods take longer to download, whereas cached mods download in
 * Stormworks: Build and Rescue
 * Sid Meier’s Civilization VI
 * Garry's Mod
+* Brick Rigs
+* Teardown
 ## Coming Soon
 
 * Crusader Kings III
