@@ -1,4 +1,4 @@
-**Hey everyone, as i dont make any money from NetherWorkshopDownloader2, I cannot keep the server's up myself!**
+**Hey everyone, as i dont make any money from NetherWorkshopDownloader, I cannot keep the server's up myself!**
 Anyone who donates will get a personal thank you and a role in my discord server:
 https://discord.gg/hakxEpem48
 (if you are doing a crypto donation, provide your discord username in the note of transaction! I will send you a thank you and give you a role!)
