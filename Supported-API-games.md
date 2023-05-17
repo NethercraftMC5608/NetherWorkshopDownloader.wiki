@@ -20,6 +20,7 @@ _Uncached workshop mods take longer to download, whereas cached mods download in
 * Garry's Mod
 * Brick Rigs
 * Teardown
+* tModLoader
 ## Coming Soon
 
 * Crusader Kings III
