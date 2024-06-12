@@ -28,4 +28,7 @@ It is just a 1 byte indicator for tkinter. You can delete it. It will be fixed.
 
 `http://127.0.0.1/fetchcollection?id=`
 
+## Video:
+https://www.youtube.com/watch?v=3a0Z16iRJQk
+
 Download: https://github.com/NethercraftMC5608/NetherWorkshopDownloader/releases/download/nwddv0.01/nwddv0.01.zip
