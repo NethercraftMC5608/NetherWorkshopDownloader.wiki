@@ -1,5 +1,7 @@
-# Hello, and thank you for using NetherWorkshopDownloader. 
-this is a pre alpha release that interfaces with the brand new API, using Updis, but also includes new features such as a brand new download handler, which supports the updis part downloading, and has way more infomation such as ETA, download speed. And know you can know the API status of it processing or erroring out, having a better understanding than a regular Internal Server Error. The UI is based on chrome (For now), and uses the web driver, this is a temporary solution.
+# Please report any [issues](https://github.com/NethercraftMC5608/NetherWorkshopDownloader/issues)
+this is a **pre pre pre alpha release** that interfaces with the brand new API, using Updis, but also includes new features such as a brand new download handler, which supports the updis part downloading, and has way more infomation such as ETA, download speed. And know you can know the API status of it processing or erroring out, having a better understanding than a regular Internal Server Error. The UI is based on chrome (For now), and uses the web driver, this is a temporary solution.
+
+Please download one at a time, async is bugged.
 
 ## What is updis?
 
@@ -12,3 +14,16 @@ The GUI needs chrome, or edge, any chromium browser (not tested, and chrome is r
 ## Use in browser / without GUI.
 
 Install the extension file `nether_workshop_downloader-0.1.9' to add the download button found on API, it can be used on any browser like firefox.
+
+## Why is there always a "DLSAP" file in directory?
+It is just a 1 byte indicator for tkinter. You can delete it. It will be fixed.
+
+## Experimental Features.
+
+### Collections are very very very experimental, they don't work correctly, please use with caution.
+
+## Endpoints
+
+`http://127.0.0.1/fetch?id=`
+
+`http://127.0.0.1/fetchcollection?id=`
